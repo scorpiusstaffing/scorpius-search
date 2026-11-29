@@ -143,7 +143,7 @@
 .brand-apex .nav .nav-cta { box-shadow: 0 1px 0 var(--amber); }
 
 /* Kop: de film vult het hele eerste scherm, de tekst staat erop, onderaan */
-.brand-apex .hero--media { min-height: 100vh; min-height: 100svh; justify-content: flex-end; }
+.brand-apex .hero--media { min-height: min(100vh, 66rem); min-height: min(100svh, 66rem); justify-content: flex-end; }
 .brand-apex .hero--media .media { position: absolute; inset: 0; height: 100%; min-height: 0; margin: 0; aspect-ratio: auto; flex: none; }
 .brand-apex .hero--media .media img, .brand-apex .hero--media .media video { object-position: var(--focus, 60% 40%); }
 .brand-apex .hero--media .veil { inset: 0; background:
@@ -151,3 +151,42 @@
 .brand-apex .hero--media .hero-wrap { padding-top: calc(var(--nav-h) + var(--s6)); padding-bottom: clamp(2.5rem, 6vh, 4.5rem); }
 .brand-apex .hero--media .hero-h { text-shadow: 0 1px 24px rgb(var(--veil) / .45); }
 @media (max-width: 720px) { .brand-apex .hero--media .media img, .brand-apex .hero--media .media video { object-position: 50% 30%; } }
+
+/* ---------- AFWISSELING: gewichtscontrast, vlakken, cijfers ---------- */
+.brand-apex .h2 { font-weight: 300; letter-spacing: -.035em; font-size: clamp(2.1rem, 1.3rem + 2.6vw, 3.4rem); line-height: 1.06; }
+.brand-apex .h2 .nw { font-weight: 700; }
+.brand-apex .hero-h { font-weight: 300; font-size: clamp(2.7rem, 1.6rem + 3.9vw, 4.7rem); line-height: 1.02; }
+.brand-apex .hero-h .w3 { font-weight: 700; }
+.brand-apex .contact-h { font-weight: 300; } .brand-apex .contact-h .nw { font-weight: 700; }
+/* What we do: drie kaarten op wit */
+.brand-apex .facts.cards .card { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--amber-deep); border-radius: 4px; padding: var(--s5) var(--s5) var(--s6); box-shadow: 0 18px 40px -28px rgb(11 15 23 / .35); }
+.brand-apex .facts dd { font-size: var(--fs-lede); font-weight: 600; letter-spacing: -.015em; line-height: 1.25; }
+.brand-apex .cta-row .h3 { font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem); font-weight: 300; line-height: 1.2; letter-spacing: -.02em; max-width: 26em; padding-left: var(--s5); border-left: 3px solid var(--amber-deep); }
+/* Rollen: amber cijfers, grote werkwoorden */
+.brand-apex .roles-list .row-n { color: var(--amber); font-size: .9rem; }
+.brand-apex .roles-list .row-title { font-size: clamp(1.6rem, 1.2rem + 1.3vw, 2.3rem); font-weight: 700; letter-spacing: -.03em; }
+.brand-apex .roles-list .row { transition: background-color .25s ease; }
+.brand-apex .roles-list .row:hover { background: rgb(248 250 252 / .04); }
+.brand-apex .roles-list .row-meta li { color: var(--muted-on-ink); }
+/* How we work: grijs vlak, grote stapnummers */
+.brand-apex #method { background: var(--paper-2); }
+.brand-apex #method .card { border-top: 0; background: #fff; border-radius: 4px; padding: var(--s6) var(--s5); position: relative; }
+.brand-apex #method .card .label { color: var(--muted); letter-spacing: .14em; }
+.brand-apex #method .card .label b { display: block; margin-top: .15em; font-size: clamp(3.2rem, 2rem + 3vw, 4.6rem); font-weight: 700; letter-spacing: -.05em; line-height: 1; color: var(--amber-deep); }
+.brand-apex #method .card .h3 { font-size: 1.6rem; font-weight: 700; letter-spacing: -.02em; margin-top: var(--s4); }
+/* Companies: amber kerncijfer, citaat met lijn, foto met kader */
+.brand-apex .keyfig .stat-num { color: var(--amber); }
+.brand-apex .quote blockquote { padding-left: var(--s5); border-left: 2px solid var(--amber); }
+.brand-apex .quote blockquote p { font-size: var(--fs-lede); line-height: 1.5; }
+.brand-apex .quote figcaption { padding-left: var(--s5); }
+.brand-apex .co-img { border-radius: 4px; box-shadow: 0 0 0 1px var(--line-on-ink), 0 40px 80px -40px #000; --focus: 50% 20%; }
+/* Candidates: leisteenblauw vlak */
+.brand-apex #candidates { background: linear-gradient(135deg, #0F2747 0%, #0B1626 100%); color: var(--on-ink); --line: var(--line-on-ink); --muted: var(--muted-on-ink); --accent: var(--accent-on-ink); }
+.brand-apex #candidates .sec-head .rule { background: var(--amber); }
+.brand-apex #candidates .lede { font-weight: 300; }
+.brand-apex #candidates + .section--cont { padding-top: var(--sec); }
+/* People: twee kaarten */
+.brand-apex .signers { border-top: 0; gap: var(--gap); }
+.brand-apex .signer { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: var(--s6) var(--s5); }
+.brand-apex .signer-n { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); font-weight: 700; }
+.brand-apex .signer-role { color: var(--accent); }
